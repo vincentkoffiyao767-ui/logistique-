@@ -1,0 +1,6 @@
+{
+  "name": "KOFFI LOGISTICS & TRANSPORT",
+  "description": "Votre partenaire de confiance pour une logistique sans frontières. Transport routier, maritime, aérien, transit, dédouanement et entreposage à Abidjan, Côte d'Ivoire.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
